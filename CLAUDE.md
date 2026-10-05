@@ -5,11 +5,14 @@ Live at **https://www.adrianrozo.com**, hosted on Vercel (project `portfolio`),
 deployed from GitHub `henryadrianrozo/portfolio` on push to `main`.
 
 Static site, no build step: `index.html` plus `styles.css`, `lightbox.js` and
-`spotify.js`. One case-study folder per app (`xusmemories/`, `xuscurrency/`,
-`xuscalendar/`, `xuspomodoro/`, `xusnotes/`, `xusdemocracy/`). They all share
-one template: header and screenshots on the left, an overview, six highlights
-and a one-line "built with" note on the right, sized to fit one screen. The
-styles live under "case study template" in `styles.css`.
+`spotify.js`. One product-brief folder per project (`xusall/`, `xusmemories/`,
+`xuscurrency/`, `xuscalendar/`, `xuspomodoro/`, `xusnotes/`, `xusdemocracy/`).
+They all share one template: header and screenshots on the left (sticky on
+desktop), and the brief on the right that scrolls: the problem, who it is for,
+three key decisions, four highlights, and my role. The homepage calls the link
+"product brief", and the project name links to it too. Copy comes from each
+app's own product docs, and claims no research that was not done. The styles
+live under "case study template" in `styles.css`.
 
 `xusmemories/XUsMemories_Handoff/` is the app's original design spec, kept
 locally and gitignored. It is not site content.
@@ -17,11 +20,11 @@ locally and gitignored. It is not site content.
 `.env.local` holds the Spotify credentials and is untracked. Do not commit it.
 
 <!-- STATUS:BEGIN -->
-**Updated:** 2026-09-18 · `0e7b7c5`  
-**State:** Live at adrianrozo.com. The case-study site for the XUs apps.  
-**Last shipped:** XUsPomodoro case study no longer says "Install it as an app"; it now says it runs in the browser with nothing to download. xusall.com already described it as a web app and needed no change.  
+**Updated:** 2026-10-05 · `6b1bf2b`  
+**State:** Live at adrianrozo.com. Every project, including XUsAll, now has a product brief (problem, who it is for, key decisions, highlights, my role) instead of an overview and six highlights.  
+**Last shipped:** Homepage link renamed "product brief", the project name links to its brief, a new XUsAll brief covering the brand, principles and design system, and a sticky screenshot column on desktop. The MySpace "time travel" idea was tried as a mockup and dropped.  
 **Missing:** Case studies for XUsContacts and XUsPhotos, which stay off the site until they ship.  
-**Next:** Add XUsContacts to the homepage and give it a case study once it is approved on the App Store.
+**Next:** Adrian to read the briefs for voice and correct anything that overstates. Add XUsContacts to the homepage and give it a brief once it is approved on the App Store.
 <!-- STATUS:END -->
 
 
